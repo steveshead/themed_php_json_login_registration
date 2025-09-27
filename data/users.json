@@ -1,0 +1,40 @@
+[
+    {
+        "id": "1",
+        "name": "Admin User",
+        "first_name": "Admin",
+        "last_name": "User",
+        "username": "admin",
+        "email": "admin@gmail.com",
+        "password": "$2y$10$Hp9OlJ0uA18pXL1BLEg4VeF9h3TKq609IseZP8XdZ1b.RXXFh8Ui2",
+        "role": "admin",
+        "created_at": "2025-08-19 16:46:19",
+        "photo": "uploads\/profile_photos\/user_1_1756779255.jpg",
+        "last_login": "September 26th, 2025 9:13 PM"
+    },
+    {
+        "id": "2",
+        "name": "Member User",
+        "first_name": "Member",
+        "last_name": "User",
+        "username": "member",
+        "email": "member@gmail.com",
+        "password": "$2y$10$Hdu0Kdr1H44NU4n2RepASe2q06YuqXw2fxUTgEcc\/CMdNGGON3e1W",
+        "role": "member",
+        "created_at": "2025-08-19 16:52:56",
+        "photo": "",
+        "last_login": "September 7th, 2025 4:31 PM"
+    },
+    {
+        "id": "3",
+        "first_name": "Joe",
+        "last_name": "Bloggs",
+        "username": "jbloggs",
+        "email": "jbloggs@gmail.com",
+        "password": "$2y$10$GaZixMYxyNC3O1NCkg\/aOuOmH1DGLn3GeB8zzSp4BtpqpLUOLezGe",
+        "role": "member",
+        "created_at": "2025-09-07 16:29:06",
+        "photo": "",
+        "last_login": "September 7th, 2025 4:29 PM"
+    }
+]
